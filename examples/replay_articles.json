@@ -1,0 +1,21 @@
+{
+ "note": "지어낸 기사(examples/demo_day.json 과 같은 하루). newsalert replay 입력 모양 예시.",
+ "items": [
+  {"time": "2026-11-05 08:12", "outlet": "가상일보", "title": "공정위, 가나제분 등 밀가루 3사 담합에 과징금 512억", "url": "https://gasang-ilbo.example/news/1001", "naver_url": "https://n.news.naver.com/mnews/article/999/0000001001", "summary": "공정거래위원회가 밀가루 가격을 함께 올린 제분 3사에 과징금과 시정명령을 내렸다."},
+  {"time": "2026-11-05 08:20", "outlet": "예시경제", "title": "밀가루값 짬짜미 3사 '철퇴'…과징금 500억대", "url": "https://yesi-economy.example/article/2001", "naver_url": "https://n.news.naver.com/mnews/article/999/0000002001", "summary": "제분 3사가 4년 동안 출고가를 맞춘 사실이 드러났다."},
+  {"time": "2026-11-05 08:40", "outlet": "샘플뉴스", "title": "다라전자 협력사들 \"하도급 대금 석 달째 못 받아\" 공정위 신고", "url": "https://sample-news.example/view/3001", "naver_url": "", "summary": "협력사 12곳이 다라전자를 하도급법 위반 혐의로 신고했다."},
+  {"time": "2026-11-05 09:05", "outlet": "모의타임즈", "title": "[분석] 밀가루 담합 과징금, 빵값에는 어떤 영향?", "url": "https://moui-times.example/2026/11/05/4001", "naver_url": "https://n.news.naver.com/mnews/article/999/0000004001", "summary": "제재 결정의 배경과 소비자 가격 영향을 짚었다."},
+  {"time": "2026-11-05 09:30", "outlet": "예시경제", "title": "사아증권, 3분기 순익 22% 늘어…공정위 제재 리스크는 부담", "url": "https://yesi-economy.example/article/2002", "naver_url": "https://n.news.naver.com/mnews/article/999/0000002002", "summary": "증권사 실적 기사."},
+  {"time": "2026-11-05 10:10", "outlet": "보기신문", "title": "[사설] 플랫폼 수수료 규제, 속도보다 설계가 먼저다", "url": "https://bogi-shinmun.example/opinion/5001", "naver_url": "https://n.news.naver.com/mnews/article/999/0000005001", "summary": "배달 플랫폼 수수료 상한 입법을 다룬 사설."},
+  {"time": "2026-11-05 10:45", "outlet": "예시경제", "title": "EU 집행위, 미국 검색업체 광고기술 반독점 조사 개시…동의의결 가능성도 거...", "url": "https://yesi-economy.example/article/2003", "naver_url": "", "summary": "EU 집행위원회가 광고 기술 시장의 자사 우대 혐의를 조사한다."},
+  {"time": "2026-11-05 11:00", "outlet": "샘플뉴스", "title": "가상밴드, 신곡 뮤직비디오 독점 공개", "url": "https://sample-news.example/view/3002", "naver_url": "https://n.news.naver.com/mnews/article/999/0000003002", "summary": "연예 기사."},
+  {"time": "2026-11-05 11:30", "outlet": "가상일보", "title": "마바그룹, 계열사 상표권 사용료 1년 새 30% 늘어", "url": "https://gasang-ilbo.example/news/1002", "naver_url": "https://n.news.naver.com/mnews/article/999/0000001002", "summary": "오너 일가 지분이 많은 지주회사로 가는 브랜드 사용료가 늘었다."},
+  {"time": "2026-11-05 12:30", "outlet": "모의타임즈", "title": "소비자단체 \"배달앱 수수료 상한, 연내 입법해야\" 성명", "url": "https://moui-times.example/2026/11/05/4002", "naver_url": "https://n.news.naver.com/mnews/article/999/0000004002", "summary": "소비자단체 연합이 국회에 입법을 촉구했다."},
+  {"time": "2026-11-05 13:20", "outlet": "샘플뉴스", "title": "[단독] 공정위, 다라전자 본사 현장조사…하도급 대금 미지급 혐의", "url": "https://sample-news.example/view/3003", "naver_url": "https://n.news.naver.com/mnews/article/999/0000003003", "summary": "공정위가 협력사 신고 일주일 만에 현장조사에 나섰다."},
+  {"time": "2026-11-05 14:00", "outlet": "보기신문", "title": "○○도의회, 학교 급식 식자재 입찰 담합 점검 촉구", "url": "https://bogi-shinmun.example/local/5002", "naver_url": "https://n.news.naver.com/mnews/article/999/0000005002", "summary": "도의원들이 교육청에 입찰 담합 점검을 요구했다."},
+  {"time": "2026-11-05 15:10", "outlet": "가상일보", "title": "가상법무법인, 공정거래 전문 변호사 5명 영입", "url": "https://gasang-ilbo.example/news/1003", "naver_url": "https://n.news.naver.com/mnews/article/999/0000001003", "summary": "로펌 인사 소식."},
+  {"time": "2026-11-05 15:40", "outlet": "예시경제", "title": "공정위, 온라인 쇼핑몰 약관 12개 유형 시정 요청", "url": "https://yesi-economy.example/article/2004", "naver_url": "https://n.news.naver.com/mnews/article/999/0000002004", "summary": "공정위가 환불 제한 등 불공정 약관을 고치게 했다."},
+  {"time": "2026-11-05 15:55", "outlet": "모의타임즈", "title": "쇼핑몰 \"환불 불가\" 약관 사라진다", "url": "https://moui-times.example/2026/11/05/4003", "naver_url": "", "summary": "공정위 약관 시정 보도."},
+  {"time": "2026-11-05 16:20", "outlet": "샘플뉴스", "title": "가나제분 \"과징금 과도\"…행정소송 검토", "url": "https://sample-news.example/view/3004", "naver_url": "https://n.news.naver.com/mnews/article/999/0000003004", "summary": "제재받은 회사가 불복을 검토한다."}
+ ]
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kr-competition-news-alert"
+version = "0.1.0"
+description = "Every 10 minutes, search Korean news for competition-law stories, let an LLM drop off-topic and already-sent ones, and e-mail only new stories"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+newsalert = "newsalert.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/hyeokyun-kr/kr-competition-news-alert"
+
+[tool.setuptools]
+packages = ["newsalert"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
