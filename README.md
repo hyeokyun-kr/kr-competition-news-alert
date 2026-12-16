@@ -9,6 +9,7 @@ E-mail alerts for Korean competition-law news. Every 10 minutes on weekdays, KR 
 - **Links chosen to avoid mail filters.** Mails link only to Naver News (the article page, or a Naver News search for the headline). In tests, Gmail blocked a whole mail because of one particular news-site link, while all 4 test mails with Naver links only went through.
 - **Delivery checks.** After sending, it checks the sender's inbox for bounce notices. After the first block of a day it resends without links. After the second it stops until the next working day.
 - **Runs on your machine** with a scheduler (launchd on macOS, or cron). State is one SQLite file.
+- **Reading desk and phone app.** [KR Competition News Desk](https://github.com/hyeokyun-kr/kr-competition-news-desk) reads the stories this tool collects, marks the ones to act on today, and shows them in a PC dashboard and an Android app.
 
 ![Example alert mail, made-up articles](examples/mail_example.png)
 
